@@ -1,0 +1,17 @@
+{
+  "name": "wienerisch",
+  "owner": {
+    "name": "Philipp",
+    "url": "https://github.com/phil-halb"
+  },
+  "metadata": {
+    "description": "Philipps Plugins für Claude, derzeit: Wienerisch."
+  },
+  "plugins": [
+    {
+      "name": "wienerisch",
+      "source": "./",
+      "description": "Claude antwortet auf Wienerisch, mit Schmäh und Grant, in den Stufen normal oder derb, plus Befehle zum Umschalten."
+    }
+  ]
+}
