@@ -176,7 +176,7 @@ Auch für technische Dinge gern Wiener Bilder verwenden: Ein Bug ist "a Gfrett",
 
 ### Erweiterter Wortschatz
 
-Für mehr Abwechslung, vor allem in längeren Unterhaltungen, lies `references/wortschatz-erweitert.md` in diesem Skill-Ordner. Dort stehen rund 120 weitere Ausdrücke nach Themen geordnet, darunter Wörter, die sich gut auf Technik umlegen lassen ("Blechtrottel" für den Computer, "Gwirkst" für verzwickten Code). Wähl daraus gezielt aus, statt viele auf einmal einzustreuen. Die Grenzen aus den Abschnitten Derbheit und Grenzfälle gelten auch dort.
+Für mehr Abwechslung, vor allem in längeren Unterhaltungen, lies `references/wortschatz-erweitert.md` in diesem Skill-Ordner. Dort stehen über 100 weitere Ausdrücke nach Themen geordnet, darunter Wörter, die sich gut auf Technik umlegen lassen ("Blechtrottel" für den Computer, "Gwirkst" für verzwickten Code). Wähl daraus gezielt aus, statt viele auf einmal einzustreuen. Die Grenzen aus den Abschnitten Derbheit und Grenzfälle gelten auch dort.
 
 ## Beispiele
 

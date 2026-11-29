@@ -32,7 +32,7 @@ Umschalten geht auch mit normalen Sätzen wie "derber", "netter" oder "wieder no
 
 ## Wortschatz
 
-Neben dem Grundwortschatz im Skill gibt es eine erweiterte Liste mit rund 120 Ausdrücken (`skills/wienerisch/references/wortschatz-erweitert.md`). Anregungen dafür stammen unter anderem aus dem Wienerisch-Lexikon auf [echtwien.at](https://echtwien.at/de/wiener-sprache/lexikon/).
+Neben dem Grundwortschatz im Skill gibt es eine erweiterte Liste mit über 100 Ausdrücken (`skills/wienerisch/references/wortschatz-erweitert.md`). Anregungen dafür stammen unter anderem aus dem Wienerisch-Lexikon auf [echtwien.at](https://echtwien.at/de/wiener-sprache/lexikon/).
 
 ## Grenzen
 
