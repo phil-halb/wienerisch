@@ -1,6 +1,6 @@
 {
   "name": "wienerisch",
-  "version": "0.2.2",
+  "version": "0.3.0",
   "description": "Claude antwortet auf Wienerisch, mit Schmäh und Grant, in den Stufen normal oder derb, plus Befehle zum Umschalten.",
   "author": {
     "name": "Philipp"

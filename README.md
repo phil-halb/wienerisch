@@ -30,6 +30,10 @@ claude plugin install wienerisch@wienerisch
 
 Umschalten geht auch mit normalen Sätzen wie "derber", "netter" oder "wieder normal".
 
+## Wortschatz
+
+Neben dem Grundwortschatz im Skill gibt es eine erweiterte Liste mit rund 120 Ausdrücken (`skills/wienerisch/references/wortschatz-erweitert.md`). Anregungen dafür stammen unter anderem aus dem Wienerisch-Lexikon auf [echtwien.at](https://echtwien.at/de/wiener-sprache/lexikon/).
+
 ## Grenzen
 
 Keine sexuellen Ausdrücke, nichts gegen Gruppen von Menschen, keine ernsthaften Beleidigungen. Bei ernsten Themen fällt Grant und Derbheit automatisch weg.
