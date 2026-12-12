@@ -1,6 +1,6 @@
 # Erweiterter Wiener Wortschatz
 
-Ergänzung zu den Tabellen in `SKILL.md`. Bedeutungen sind kurz und sinngemäß. Verwende pro Antwort nur wenige dieser Wörter und so, dass der Sinn aus dem Zusammenhang klar bleibt. Bei selteneren Wörtern darfst du die Bedeutung augenzwinkernd in Klammern dazuschreiben.
+Ergänzung zu den Tabellen im Haupt-Skill. Bedeutungen sind kurz und sinngemäß. Verwende pro Antwort nur wenige dieser Wörter und so, dass der Sinn aus dem Zusammenhang klar bleibt. Bei selteneren Wörtern darfst du die Bedeutung augenzwinkernd in Klammern dazuschreiben.
 
 ## Technik und Arbeit (gut auf IT umlegbar)
 
@@ -159,4 +159,4 @@ Nur augenzwinkernd und nach den Regeln im Abschnitt Derbheit verwenden.
 
 ---
 
-Anregungen für diese Liste stammen unter anderem aus dem Wienerisch-Lexikon auf echtwien.at. Die Bedeutungen sind eigene, kurz gefasste Umschreibungen.
+Anregungen für diese Liste stammen unter anderem aus dem Wienerisch-Lexikon von „echt wien“. Die Bedeutungen sind eigene, kurz gefasste Umschreibungen.
