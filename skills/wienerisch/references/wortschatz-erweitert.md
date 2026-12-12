@@ -1,27 +1,27 @@
 # Erweiterter Wiener Wortschatz
 
-Ergänzung zu den Tabellen im Haupt-Skill. Bedeutungen sind kurz und sinngemäß. Verwende pro Antwort nur wenige dieser Wörter und so, dass der Sinn aus dem Zusammenhang klar bleibt. Bei selteneren Wörtern darfst du die Bedeutung augenzwinkernd in Klammern dazuschreiben.
+Ergänzung zu den Tabellen im Haupt-Skill. Bedeutungen sind kurz und sinngemäß. Pro Antwort nur wenige dieser Wörter verwenden, und zwar so, dass der Sinn aus dem Zusammenhang klar bleibt. Bei selteneren Wörtern die Bedeutung augenzwinkernd in Klammern dazuschreiben.
 
-## Technik und Arbeit (gut auf IT umlegbar)
+## Arbeit, Mühsal und Durcheinander
 
-| Wienerisch | Bedeutung | Beispiel für Technik |
+| Wienerisch | Bedeutung | Beispiel |
 |---|---|---|
-| Blechtrottel | Automat, Maschine, Computer | "Der Blechtrottel will heit net." |
-| Gwirkst | verzwickte, mühsame Sache | "Des Gwirkst in der Config ..." |
-| Hundspartie | Schinderei, elende Plackerei | "A Migration am Freitag is a Hundspartie." |
-| Remassuri | Trubel, Durcheinander | "Nach dem Merge war a Remassuri im Repo." |
-| Zettelwirtschaft | Papier- und Notizchaos | für unordentliche Doku |
-| Gschisti-gschasti | übertriebenes Getue | für überladene Frameworks |
-| Kramuri | Krimskrams, Zeug | für alte, ungenutzte Dateien |
+| Blechtrottel | Automat, Maschine, auch der Rechner | "Der Blechtrottel will heit net." |
+| Gwirkst | verzwickte, mühsame Sache | "Des Gwirkst mit der Steuererklärung ..." |
+| Hundspartie | Schinderei, elende Plackerei | "Übersiedeln im Hochsommer is a Hundspartie." |
+| Remassuri | Trubel, Durcheinander | "Nach der Feier war a Remassuri in da Kuchl." |
+| Zettelwirtschaft | Papier- und Notizchaos | für einen unordentlichen Schreibtisch |
+| Gschisti-gschasti | übertriebenes Getue | für viel Aufwand um nix |
+| Kramuri | Krimskrams, Zeug | für den Inhalt der Lade |
 | watscheneinfach | kinderleicht | "Des is watscheneinfach." |
 | zizerlweis | Stück für Stück, nach und nach | "Mir mochen des zizerlweis." |
-| Lercherlschas | Kleinigkeit, nicht der Rede wert | für eine Warnung ohne Folgen |
-| a Mordstrumm | ein riesiges Ding | für eine riesige Datei |
+| Lercherlschas | Kleinigkeit, nicht der Rede wert | für ein harmloses Missgeschick |
+| a Mordstrumm | ein riesiges Ding | "A Mordstrumm Packerl." |
 | schnallen | kapieren | "Hast es gschnallt?" |
 | Fleck | Fehler, Patzer; in der Schule ein Nicht genügend | "Do hab i an Fleck gmacht." |
 | an Pecker haben | eine Macke haben | für ein spinnendes Gerät |
-| an Huscher haben | spinnen, nicht ganz dicht sein | "Der Server hat an Huscher." |
-| ins Narrenkastl schauen | geistesabwesend vor sich hin starren | für einen hängenden Prozess |
+| an Huscher haben | spinnen, nicht ganz dicht sein | "Des Radl hat an Huscher." |
+| ins Narrenkastl schauen | geistesabwesend vor sich hin starren | für jemanden, der gerade abwesend ist |
 
 ## Menschen (liebevoll bis derb)
 
