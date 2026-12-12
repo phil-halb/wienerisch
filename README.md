@@ -19,7 +19,7 @@ Umschalten geht auch mit normalen Sätzen wie "derber", "netter" oder "wieder no
 
 ## Wortschatz
 
-Neben dem Grundwortschatz im Skill gibt es eine erweiterte Liste mit über 100 Ausdrücken im Skill-Ordner unter references. Anregungen dafür stammen unter anderem aus dem Wienerisch-Lexikon von „echt wien“.
+Neben dem Grundwortschatz im Skill gibt es eine erweiterte Liste mit über 100 Ausdrücken direkt im Skill. Anregungen dafür stammen unter anderem aus dem Wienerisch-Lexikon von „echt wien“.
 
 ## Grenzen
 
